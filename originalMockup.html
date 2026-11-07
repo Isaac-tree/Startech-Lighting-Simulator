@@ -1,0 +1,69 @@
+<!--original file, i will upload full code tommorow-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarDesk - Lighting Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--set class to "faderButtonOn" when fader is above value of 0-->
+<input type="range" class="fader" value="0">
+<br>
+<button class="faderButton">Ch1</button>
+<br>
+<input type="range" class="fader" value="0">
+<br>
+<button class="faderButtonOn">Ch2</button>
+
+<br>
+<br>
+
+<div class="tab">
+  <button class="tablinks" onclick="tab(event, 'home')">Home</button>
+  <button class="tablinks" onclick="tab(event, 'cues')">Cues</button>
+  <button class="tablinks" onclick="tab(event, 'patch')">Patch</button>
+  <button class="tablinks" onclick="tab(event, 'settings')">Settings</button>
+  <button class="tablinks" onclick="tab(event, 'about')">About</button>
+</div>
+
+<div id="home" class="tabcontent">
+
+</div>
+
+<div id="cues" class="tabcontent">
+  <h3>Cues</h3>
+  <button>+ Create</button>
+</div>
+
+<div id="patch" class="tabcontent">
+  <h3>Patch</h3>
+  <p>Channel | Fixture Name</p>
+  <p>-----------------------------------</p>
+  <p>001-010 | Chauvet Proffesional Colourdash Par H12ip</p>
+  <p>010-013 | Stairville xBrick Full-Colour 16x3W</p>
+  <p>013-016 | Chauvet DJ indimidator beam LED 350</p>
+</div>
+
+
+<script>    
+function tab(evt, stuff) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(stuff).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+</script>
+    
+</body>
+</html>
