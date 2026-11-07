@@ -1,1 +1,0 @@
-# Startech-Lighting-Simulator
