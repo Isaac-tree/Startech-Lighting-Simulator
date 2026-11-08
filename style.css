@@ -82,3 +82,119 @@ option:hover{
     border-width: 10px;
     border-width: 100px;
 }
+
+.rbow{
+    transform: all ease-in;
+    animation: rbow 10 s infinite linear;
+}
+@keyframes rbow{
+    0%{ filter: hue-rotate(-360deg);}
+    100%{ filter: hue-rotate(0deg); }
+}
+
+.flames{
+    transform: all ease-in;
+    animation: flames 1s infinite linear;
+}
+@keyframes flames{
+    0%{ filter: hue-rotate(40deg);}
+    50%{ filter: hue-rotate(10deg); }
+    100%{ filter: hue-rotate(40deg);}
+}
+
+.aqualx {
+    transition: all 1s ease-in;
+    animation: aqualx 3s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes aqualx {
+    0% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ffff);}
+    50% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #0011ff);}
+    100% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ffff);}
+}
+
+.pink {
+    transition: all 1s ease-in;
+    animation: pink 3s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes pink {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #4c00ff);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0095);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #4c00ff);}
+}
+
+.field {
+    transition: all 1s ease-in;
+    animation: field 3s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes field {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #eeff00);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ff37);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #eeff00);}
+}
+
+.onoff{
+    transition: all 1s;
+    animation: onoff 1s infinite;
+}
+
+@keyframes onoff {
+    0%,50%{opacity: 100;}
+    51%,100%{opacity: 0;}
+}
+
+.sine{
+    transition: all 1s;
+    animation: sine 1s infinite;
+}
+
+@keyframes sine {
+    0%{opacity: 100;}
+    50%{opacity: 0;}
+    100%{opacity: 100;}
+}
+
+.sawtooth{
+    transition: all 1s;
+    animation: sawtooth 1s infinite;
+}
+
+@keyframes sawtooth {
+    0%{opacity: 0;}
+    100%{opacity: 100;}
+}
+
+.rsawtooth{
+    transition: all 1s;
+    animation: rsawtooth 1s infinite;
+}
+
+@keyframes rsawtooth {
+    0%{opacity: 100;}
+    100%{opacity: 0;}
+}
+
+.hs{
+    transition: all 1s ease;
+    animation: hs 1s infinite linear alternate-reverse;
+}
+
+@keyframes hs {
+    0%{opacity: 0;}
+    10%{opacity: 0.20;}
+    20%{opacity: 0.10;}
+    30%{opacity: 0.40;}
+    40%{opacity: 0.20;}
+    50%{opacity: 0.60;}
+    60%{opacity: 0.40;}
+    70%{opacity: 0.80;}
+    80%{opacity: 0.60;}
+    90%{opacity: 100;}
+    91%{opacity: 0;}
+    100%{opacity: 0;}
+}
