@@ -83,13 +83,21 @@ option:hover{
     border-width: 100px;
 }
 
+img{
+    transform-origin: top center;
+}
+
 .rbow{
     transform: all ease-in;
     animation: rbow 10 s infinite linear;
 }
 @keyframes rbow{
-    0%{ filter: hue-rotate(-360deg);}
-    100%{ filter: hue-rotate(0deg); }
+    0% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
+    20% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ffd900);}
+    40% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #09ff00);}
+    60% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #1900ff);}
+    80% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff00d4);}
+    100% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
 }
 
 .flames{
@@ -197,4 +205,41 @@ option:hover{
     90%{opacity: 100;}
     91%{opacity: 0;}
     100%{opacity: 0;}
+}
+
+.swing{
+    transition: all 2s ease;
+    animation: swing 2s infinite linear alternate-reverse;
+}
+
+@keyframes swing {
+    0%{ rotate: 10deg;}
+    100%{ rotate: -10deg;}
+}
+
+.drunken{
+    transition: all 2s ease;
+    animation: drunken 2s infinite linear alternate-reverse;
+}
+
+@keyframes drunken {
+    0%{ rotate: 80deg;}
+    30%{ rotate: -40deg;}
+    50%{ rotate: 20deg;}
+    70%{ rotate: -70deg;}
+}
+
+.ballyhoo{
+    transition: all 3s ease;
+    animation: ballyhoo 3s infinite linear alternate-reverse;
+}
+
+@keyframes ballyhoo {
+    0%{ rotate: 80deg;}
+    25%{ rotate: -80deg;}
+    40%{ rotate: 40deg;}
+    55%{ rotate: -40deg;}
+    70%{ rotate: 70deg;}
+    85%{ rotate: -70deg;}
+    100%{ rotate: 0deg;}
 }
