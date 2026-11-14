@@ -87,6 +87,11 @@ img{
     transform-origin: top center;
 }
 
+#elipsoidal{
+    transform-origin: top center;
+    filter: saturate(0) brightness(16) sepia(0) invert(0) drop-shadow(0px 0px 0px #fffc63);
+}
+
 .rbow{
     transform: all ease-in;
     animation: rbow 10 s infinite linear;
