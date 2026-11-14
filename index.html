@@ -33,9 +33,7 @@
     <h3>Patch</h3>
     <p>Channel | Fixture Name</p>
     <p>-----------------------------------</p>
-    <p>001-010 | Chauvet Proffesional Colourdash Par H12ip</p>
-    <p>010-013 | Stairville xBrick Full-Colour 16x3W</p>
-    <p>013-016 | Chauvet DJ indimidator beam LED 350</p>
+    <p>001-003 | Chauvet Proffesional Rogue Outcast 2 Beam</p>
   </div>
 
   <div id="settings" class="tabcontent">
@@ -50,7 +48,6 @@
     <p>DISCLAIMER: this project is not affiliated nor is it induced with any companies mentioned, these include Chauvet Professional, Chauvet DJ, Stairville, LEDj. There are the rightful owners of their products. This site was created for fun and education, not to promote their products.</p>
     <br>
     <p style="font-weight: bold;">Created by Alfie and Isaac</p>
-    <p>In association with UC Startech</p>
 
     <p>Thanks to w3schools for helping with some code</p>
 
@@ -72,6 +69,7 @@
     <option value="rainbow">Rainbow</option>
     <option value="pink">Pink</option>
     <option value="field">Field</option>
+    <input id="speed" type="range">
   </select>
 
   <h4>Intensity</h4>
@@ -85,6 +83,7 @@
     <option value="accordian">Accordian</option>
     <option value="hs">Helter Skelter</option>
     <option value="lightning">Lightning</option>
+    <input id="speed" type="range">
   </select>
 
   <h4>Movement</h4>
@@ -98,6 +97,7 @@
     <option value="heart">Heart</option>
     <option value="star">Star</option>
     <option value="ballyhoo">Ballyhoo</option>
+    <input id="speed" type="range">
   </select>
 
   <h4>Gobo</h4>
@@ -115,6 +115,15 @@
 
   </div>
 </div>
+
+<br>
+
+<button id="clear">Clear</button>
+<button>Record</button>
+<!--set id to fixtureSelected when selected-->
+<button id="fixture">1</button>
+<button id="fixtureSelected">2</button>
+<br>
 
 <!--set class to "faderButtonOn" when fader is above value of 0-->
 <input type="range" class="fader" value="0">
