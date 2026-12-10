@@ -264,7 +264,7 @@ img{
     border-color: #eeff00;
 }
 
-#speed{
+#speed,#foh{
     appearance: none;
     background: rgb(41, 41, 41);
     accent-color: blueviolet;
