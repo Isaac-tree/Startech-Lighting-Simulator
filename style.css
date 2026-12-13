@@ -112,7 +112,7 @@ img{
 
 .rbow{
     transform: all ease-in;
-    animation: rbow 10 s infinite linear;
+    animation: rbow 1 s infinite linear;
 }
 @keyframes rbow{
     0% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
@@ -135,7 +135,7 @@ img{
 
 .aqualx {
     transition: all 1s ease-in;
-    animation: aqualx 3s infinite linear;
+    animation: aqualx 1s infinite linear;
     mix-blend-mode: screen; 
 }
 
@@ -147,7 +147,7 @@ img{
 
 .pink {
     transition: all 1s ease-in;
-    animation: pink 3s infinite linear;
+    animation: pink 1s infinite linear;
     mix-blend-mode: screen; 
 }
 
@@ -159,7 +159,7 @@ img{
 
 .field {
     transition: all 1s ease-in;
-    animation: field 3s infinite linear;
+    animation: field 1s infinite linear;
     mix-blend-mode: screen; 
 }
 
@@ -253,8 +253,8 @@ img{
 }
 
 .ballyhoo{
-    transition: all 3s ease;
-    animation: ballyhoo 3s infinite linear alternate-reverse;
+    transition: all 2s ease;
+    animation: ballyhoo 2s infinite linear alternate-reverse;
 }
 
 @keyframes ballyhoo {
