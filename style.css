@@ -37,6 +37,20 @@ button{
     border-radius: 10px;
 }
 
+button:hover{
+    border-color: rgb(60,60,60);
+    background-color: rgb(41, 41, 41);
+}
+
+.faderButton:hover{
+    background-color: rgb(25, 7, 42);
+    border-color: blueviolet;
+}
+
+.tablinks:hover{
+    animation: hover 0.5s linear;
+}
+
 .tablinks{
     border-color: blue;
     color: grey;
@@ -247,6 +261,39 @@ img{
     70%{ rotate: 70deg;}
     85%{ rotate: -70deg;}
     100%{ rotate: 0deg;}
+}
+
+/* ui animations */
+
+@keyframes hover {
+    from{
+        border-color: blue;
+        color: grey;
+    }
+    to{
+        border-color: blueviolet;
+        color: lightgrey;
+    }
+}
+
+@keyframes reset {
+    from{
+        border-color: blueviolet;
+        color: lightgrey;
+    }
+    to{
+        border-color: blue;
+        color: grey;
+    }
+}
+
+.tablinks:hover{
+    border-color: blueviolet;
+    color: lightgrey;
+}
+
+.tablinks{
+    animation: reset 0.5s;
 }
 
 #clear{
