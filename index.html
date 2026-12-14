@@ -7,9 +7,18 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
     <link rel="icon" type="image/ico" href="STLS.ico">
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+    <script>
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      OneSignalDeferred.push(async function(OneSignal) {
+      await OneSignal.init({
+      appId: "c6bec77c-337c-402b-8bc8-e9689470f204",
+      });
+    });
+    </script>
 </head>
 <body>
-
+  
 <div class="controls">
   <div class="tab">
     <button class="tablinks" onclick="tab(event, 'home')">Home</button>
