@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return copy;
     });
     const button = document.createElement("button");
-    button.textContent = "Go cue " + ++cueCount;
+    button.textContent = "Cue " + ++cueCount;
     button.style.display = "block";
     button.style.marginTop = "6px";
     button.addEventListener("click", () => {
@@ -141,7 +141,8 @@ document.addEventListener("DOMContentLoaded", () => {
     aqua: p => `hsl(${180 + wave(p) * 55}, 100%, 50%)`,
     rainbow: p => `hsl(${p * 360}, 100%, 50%)`,
     pink: p => `hsl(${258 + wave(p) * 68}, 100%, 50%)`,
-    field: p => `hsl(${65 + wave(p) * 68}, 100%, 50%)`
+    field: p => `hsl(${65 + wave(p) * 68}, 100%, 50%)`,
+    aurora: p => `hsl(${180 + wave(p) * 100}, 100%,50%)`
   };
 
   const intensityEffects = {
@@ -201,7 +202,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const offset = f.moves ? movementEffects[f.movementFx]?.(m, n) ?? 0 : 0;
         lamp.style.opacity = brightness;
         lamp.style.rotate = Number(lamp.dataset.base) + offset + "deg";
-        lamp.style.filter = `saturate(0) brightness(2) drop-shadow(0 0 0 ${colour})`;
+        lamp.style.filter = `saturate(0) brightness(2) invert(1) drop-shadow(0 0 0 ${colour})`;
       });
     });
 

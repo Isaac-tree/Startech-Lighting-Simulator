@@ -169,6 +169,12 @@ img{
     100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #eeff00);}
 }
 
+@keyframes aurora {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #09ff00);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #003cff);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #b700ff);}
+}
+
 .onoff{
     transition: all 1s;
     animation: onoff 1s infinite;
@@ -300,7 +306,7 @@ img{
     animation: reset 0.5s;
 }
 
-#clear{
+#clear,#deleteCue{
     background-color: red;
 }
 #clear:hover{
@@ -315,9 +321,22 @@ img{
     border-color: #eeff00;
 }
 
-#speed,#foh{
+#speed,#foh,#loopcues{
     appearance: none;
     background: rgb(41, 41, 41);
     accent-color: blueviolet;
     border-radius: 20px;
+}
+
+#loopcues{
+    width: 35px;
+}
+
+select,#time{
+    background-color: rgb(60,60,60);
+    color: white;
+    border-radius: 4px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(41, 41, 41);
 }

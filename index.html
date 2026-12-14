@@ -28,6 +28,21 @@
   <div id="cues" class="tabcontent">
     <h3>Cues</h3>
     <button>+ Create</button>
+    <!--when a cue is there display the following content
+
+    <br>
+    <button id="deleteCue">Delete</button>
+    <button>Rename</button>
+    <label>Cue Type</label>
+    <select id="cueMode">
+      <option value="null">None</option>
+      <option value="timer">Timer</option>
+    </select>
+
+    show the next code if the value is timer
+
+    <input id="time" type="number" min="0.00" max="100.00" placeholder="Time (ms)">
+    -->
   </div>
 
   <div id="patch" class="tabcontent">
@@ -46,6 +61,9 @@
     <br>
     <p>House Lights</p>
     <input id="foh" type="range" value="0">
+    <br><br>
+    <span>Loop Cues </span>
+    <input id="loopcues" type="range" value="0" min="0" max="1">
   </div>
 
   <div id="about" class="tabcontent">
@@ -74,6 +92,7 @@
     <option value="rainbow">Rainbow</option>
     <option value="pink">Pink</option>
     <option value="field">Field</option>
+    <option value="aurora">Aurora</option>
     <input id="speed" type="range">
   </select>
 
@@ -114,6 +133,9 @@
 <!--set id to fixtureSelected when selected-->
 <button id="fixture">1</button>
 <button id="fixtureSelected">2</button>
+<button onclick="alert('This feature is currently unavalible')">Play</button>
+<button onclick="alert('This feature is currently unavalible')">Next Cue</button>
+<button onclick="alert('This feature is currently unavalible')">Prev Cue</button>
 <br>
 
 <!--set class to "faderButtonOn" when fader is above value of 0-->
