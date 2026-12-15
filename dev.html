@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startech Lightning Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="icon" type="image/png" href="STLS Logo.png">
+</head>
+<body>
+
+<div class="controls">
+  <div class="tab">
+    <button class="tablinks" onclick="tab(event, 'home')">Home</button>
+    <button class="tablinks" onclick="tab(event, 'colour')">Colour</button>
+    <button class="tablinks" onclick="tab(event, 'lx')">Effects</button>
+    <button class="tablinks" onclick="tab(event, 'cues')">Cues</button>
+    <button class="tablinks" onclick="tab(event, 'patch')">Patch</button>
+    <button class="tablinks" onclick="tab(event, 'settings')">Settings</button>
+    <button class="tablinks" onclick="tab(event, 'about')">About</button>
+  </div>
+
+  <div id="home" class="tabcontent">
+
+  </div>
+
+  <div id="cues" class="tabcontent">
+    <h3>Cues</h3>
+    <button>+ Create</button>
+    <!--when a cue is there display the following content
+
+    <br>
+    <button id="deleteCue">Delete</button>
+    <button>Rename</button>
+    <label>Cue Type</label>
+    <select id="cueMode">
+      <option value="null">None</option>
+      <option value="timer">Timer</option>
+    </select>
+
+    show the next code if the value is timer
+
+    <input id="time" type="number" min="0.00" max="100.00" placeholder="Time (ms)">
+    -->
+  </div>
+
+  <div id="patch" class="tabcontent">
+    <h3>Patch</h3>
+    <p>Channel | Fixture Name</p>
+    <p>-----------------------------------</p>
+    <p>001-003 | Chauvet Proffesional Rogue Outcast 2 Beam</p>
+    <p>003-005 | Chauvet DJ Eve E-100z</p>
+  </div>
+
+  <div id="settings" class="tabcontent">
+    <h3>Settings</h3>
+    <button onclick="alert('This feature is currently unavalible')">Save</button>
+    <button onclick="alert('This feature is currently unavalible')">Save As</button>
+    <button onclick="alert('This feature is currently unavalible')">Load</button>
+
+    <h3>General</h3>
+    <p>House Lights</p>
+    <input id="foh" type="range" value="0">
+    <h3>Cues</h3>
+    <span>Loop Cues </span>
+    <input id="slider" type="range" value="0" min="0" max="1">
+
+    <h3>Developer Options</h3>
+    <a href="index.html">Exit Developer Mode</a>
+
+    <h3>Fixture Settings</h3>
+    <span>Allow filament bulb blowing </span>
+    <input id="slider" type="range" value="1" min="0" max="1">
+    <br><br>
+    <span>Pre-heat filament bulbs </span>
+    <input id="slider" type="range" value="0" min="0" max="1">
+
+    <h3>Thearte Settings</h3>
+    <span>DMX Output </span>
+    <select>
+      <option value="uni1">Universe 1</option>
+      <option value="null">None</option>
+    </select>
+  </div>
+
+  <div id="about" class="tabcontent">
+    <h3>About</h3>
+    <p>DISCLAIMER: this project is not affiliated nor is it induced with any companies mentioned, these include Chauvet Professional and Chauvet DJ. There are the rightful owners of their products.</p>
+    <br>
+    <p style="font-weight: bold;">Created by Alfie and Isaac</p>
+
+    <p>Thanks to w3schools for helping with some code</p>
+
+  </div>
+
+  <div id="colour" class="tabcontent">
+    <h3>Colour</h3>
+    <input id="colpicker" type="color">
+  </div>
+
+  <div id="lx" class="tabcontent">
+    <h3>Effects</h3>
+    <h4>Colour</h4>
+
+  <select id="collx" name="collx">
+    <option value="null">None</option>
+    <option value="flames">Flames</option>
+    <option value="aqua">Aqua</option>
+    <option value="rainbow">Rainbow</option>
+    <option value="pink">Pink</option>
+    <option value="field">Field</option>
+    <option value="aurora">Aurora</option>
+    <input id="speed" type="range">
+  </select>
+
+  <h4>Intensity</h4>
+
+  <select id="collx" name="collx">
+    <option value="null">None</option>
+    <option value="onoff">On/Off</option>
+    <option value="sine">Sine</option>
+    <option value="sawtooth">Sawtooth</option>
+    <option value="rsawtooth">Reverse Sawtooth</option>
+    <option value="accordian">Accordian</option>
+    <option value="hs">Helter Skelter</option>
+    <option value="lightning">Lightning</option>
+    <input id="speed" type="range">
+  </select>
+
+  <h4>Movement</h4>
+
+  <select id="collx" name="collx">
+    <option value="null">None</option>
+    <option value="swing">Swing</option>
+    <option value="drunken">Drunken</option>
+    <option value="ballyhoo">Ballyhoo</option>
+    <input id="speed" type="range">
+  </select>
+
+  <h4>Shutter Strobe</h4>
+  <input id="sstrobe" type="range" value="0">
+
+  </div>
+</div>
+
+<br>
+
+<button id="clear">Clear</button>
+<button>Record</button>
+<!--set id to fixtureSelected when selected-->
+<button id="fixture">1</button>
+<button id="fixtureSelected">2</button>
+<button id="fixture">3</button>
+<button id="fixture">4</button>
+<button onclick="alert('This feature is currently unavalible')">Play</button>
+<button onclick="alert('This feature is currently unavalible')">Next Cue</button>
+<button onclick="alert('This feature is currently unavalible')">Prev Cue</button>
+<br>
+
+<!--set class to "faderButtonOn" when fader is above value of 0-->
+<input type="range" class="fader" value="0">
+<input type="range" class="fader" value="0">
+<br>
+<button class="faderButton">Ch1</button>
+<span>⠀⠀⠀⠀</span>
+<button class="faderButton">Ch2</button>
+
+<br>
+
+<div class="visualiser">
+    <img id="mover" src="lightbeam.png" style="rotate: -25deg;">
+    <img id="mover" src="lightbeam.png">
+    <img id="mover" src="lightbeam.png">
+    <img id="mover" src="lightbeam.png">
+    <img id="mover" src="lightbeam.png">
+    <img id="mover" src="lightbeam.png" style="rotate: 25deg;">
+    <br>
+    <br>
+    <img id="elipsoidal" src="lightbeam.png" style="rotate: 200deg;">
+    <img id="elipsoidal" src="lightbeam.png" style="rotate: -200deg; padding-left: 10px;">
+</div>
+    
+</body>
+</html>

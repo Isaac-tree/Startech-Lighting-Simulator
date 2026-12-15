@@ -175,6 +175,12 @@ img{
     100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #b700ff);}
 }
 
+@keyframes primary {
+    0%,30%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
+    31%,60%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ff00);}
+    61%,100%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #0000ff);}
+}
+
 .onoff{
     transition: all 1s;
     animation: onoff 1s infinite;
@@ -321,14 +327,14 @@ img{
     border-color: #eeff00;
 }
 
-#speed,#foh,#loopcues{
+#speed,#foh,#slider{
     appearance: none;
     background: rgb(41, 41, 41);
     accent-color: blueviolet;
     border-radius: 20px;
 }
 
-#loopcues{
+#slider{
     width: 35px;
 }
 
@@ -339,4 +345,15 @@ select,#time{
     border-width: 2px;
     border-style: solid;
     border-color: rgb(41, 41, 41);
+}
+
+#mover{
+    width: 310px;
+    display: inline;
+    margin-left: -120px;
+}
+
+#elipsoidal{
+    width: 310px;
+    display: inline-block;
 }
