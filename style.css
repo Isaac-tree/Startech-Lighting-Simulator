@@ -357,3 +357,8 @@ select,#time{
     width: 310px;
     display: inline-block;
 }
+
+a,a:visited{
+    color: blue;
+    text-decoration: none;
+}
