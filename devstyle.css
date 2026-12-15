@@ -1,0 +1,364 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html{
+    scrollbar-width: none;
+}
+
+.fader{
+    appearance: none;
+    background: rgb(41, 41, 41);
+    margin-top: 100px;
+    rotate: -90deg;
+    accent-color: blueviolet;
+    border-radius: 20px;
+}
+
+.faderButton{
+    overflow: hidden;
+    margin-top: 60px;
+    margin-left: 47px;
+    background-color: black;
+    border-color: blueviolet;
+    color: blueviolet;
+}
+.faderButtonOn{
+    overflow: hidden;
+    margin-top: 60px;
+    margin-left: 47px;
+    background-color: blueviolet;
+    border-color: blueviolet;
+    color: black;
+}
+
+button{
+    border-color: rgb(41, 41, 41);
+    background-color: rgb(60,60,60);
+    color: white;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+button:hover{
+    border-color: rgb(60,60,60);
+    background-color: rgb(41, 41, 41);
+}
+
+.faderButton:hover{
+    background-color: rgb(25, 7, 42);
+    border-color: blueviolet;
+}
+
+.tablinks:hover{
+    animation: hover 0.5s linear;
+}
+
+.tablinks{
+    border-color: blue;
+    color: grey;
+    font-size: larger;
+    border-radius: 3px;
+}
+
+.controls{
+    top: 20;
+    left: 90;
+}
+
+option{
+    background: rgb(41, 41, 41);
+    color: white;
+}
+
+#collx{
+    appearance: none;
+    background: rgb(41, 41, 41);
+    border-radius: 8px;
+    text-align: center;
+    color: blueviolet;
+}
+
+option:hover{
+    background: blueviolet;
+}
+
+#colpicker{
+    background: rgb(41, 41, 41);
+}
+
+#sstrobe{
+    appearance: none;
+    background: rgb(41, 41, 41);
+    accent-color: blueviolet;
+    border-radius: 20px;
+}
+
+.visualiser{
+    border-color: white;
+    border-width: 10px;
+    border-width: 100px;
+}
+
+img{
+    transform-origin: top center;
+}
+
+#elipsoidal{
+    transform-origin: top center;
+    filter: saturate(0) brightness(16) sepia(0) invert(0) drop-shadow(0px 0px 0px #fffc63);
+}
+
+.rbow{
+    transform: all ease-in;
+    animation: rbow 1 s infinite linear;
+}
+@keyframes rbow{
+    0% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
+    20% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ffd900);}
+    40% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #09ff00);}
+    60% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #1900ff);}
+    80% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff00d4);}
+    100% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
+}
+
+.flames{
+    transform: all ease-in;
+    animation: flames 1s infinite linear;
+}
+@keyframes flames{
+    0%{ filter: hue-rotate(40deg);}
+    50%{ filter: hue-rotate(10deg); }
+    100%{ filter: hue-rotate(40deg);}
+}
+
+.aqualx {
+    transition: all 1s ease-in;
+    animation: aqualx 1s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes aqualx {
+    0% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ffff);}
+    50% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #0011ff);}
+    100% { filter: saturate(0) brightness(2) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ffff);}
+}
+
+.pink {
+    transition: all 1s ease-in;
+    animation: pink 1s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes pink {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #4c00ff);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0095);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #4c00ff);}
+}
+
+.field {
+    transition: all 1s ease-in;
+    animation: field 1s infinite linear;
+    mix-blend-mode: screen; 
+}
+
+@keyframes field {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #eeff00);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ff37);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #eeff00);}
+}
+
+@keyframes aurora {
+    0% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #09ff00);}
+    50% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #003cff);}
+    100% { filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #b700ff);}
+}
+
+@keyframes primary {
+    0%,30%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #ff0000);}
+    31%,60%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #00ff00);}
+    61%,100%{filter: saturate(0) brightness(3) sepia(0) invert(0) drop-shadow(0px 0px 0px #0000ff);}
+}
+
+.onoff{
+    transition: all 1s;
+    animation: onoff 1s infinite;
+}
+
+@keyframes onoff {
+    0%,50%{opacity: 100;}
+    51%,100%{opacity: 0;}
+}
+
+.sine{
+    transition: all 1s;
+    animation: sine 1s infinite;
+}
+
+@keyframes sine {
+    0%{opacity: 100;}
+    50%{opacity: 0;}
+    100%{opacity: 100;}
+}
+
+.sawtooth{
+    transition: all 1s;
+    animation: sawtooth 1s infinite;
+}
+
+@keyframes sawtooth {
+    0%{opacity: 0;}
+    100%{opacity: 100;}
+}
+
+.rsawtooth{
+    transition: all 1s;
+    animation: rsawtooth 1s infinite;
+}
+
+@keyframes rsawtooth {
+    0%{opacity: 100;}
+    100%{opacity: 0;}
+}
+
+.hs{
+    transition: all 1s ease;
+    animation: hs 1s infinite linear alternate-reverse;
+}
+
+@keyframes hs {
+    0%{opacity: 0;}
+    10%{opacity: 0.20;}
+    20%{opacity: 0.10;}
+    30%{opacity: 0.40;}
+    40%{opacity: 0.20;}
+    50%{opacity: 0.60;}
+    60%{opacity: 0.40;}
+    70%{opacity: 0.80;}
+    80%{opacity: 0.60;}
+    90%{opacity: 100;}
+    91%{opacity: 0;}
+    100%{opacity: 0;}
+}
+
+.swing{
+    transition: all 2s ease;
+    animation: swing 2s infinite linear alternate-reverse;
+}
+
+@keyframes swing {
+    0%{ rotate: 10deg;}
+    100%{ rotate: -10deg;}
+}
+
+.drunken{
+    transition: all 2s ease;
+    animation: drunken 2s infinite linear alternate-reverse;
+}
+
+@keyframes drunken {
+    0%{ rotate: 80deg;}
+    30%{ rotate: -40deg;}
+    50%{ rotate: 20deg;}
+    70%{ rotate: -70deg;}
+}
+
+.ballyhoo{
+    transition: all 2s ease;
+    animation: ballyhoo 2s infinite linear alternate-reverse;
+}
+
+@keyframes ballyhoo {
+    0%{ rotate: 80deg;}
+    25%{ rotate: -80deg;}
+    40%{ rotate: 40deg;}
+    55%{ rotate: -40deg;}
+    70%{ rotate: 70deg;}
+    85%{ rotate: -70deg;}
+    100%{ rotate: 0deg;}
+}
+
+/* ui animations */
+
+@keyframes hover {
+    from{
+        border-color: blue;
+        color: grey;
+    }
+    to{
+        border-color: blueviolet;
+        color: lightgrey;
+    }
+}
+
+@keyframes reset {
+    from{
+        border-color: blueviolet;
+        color: lightgrey;
+    }
+    to{
+        border-color: blue;
+        color: grey;
+    }
+}
+
+.tablinks:hover{
+    border-color: blueviolet;
+    color: lightgrey;
+}
+
+.tablinks{
+    animation: reset 0.5s;
+}
+
+#clear,#deleteCue{
+    background-color: red;
+}
+#clear:hover{
+    background-color: #750000;
+}
+
+#fixture{
+    border-radius: 6px;
+}
+#fixtureSelected{
+    border-radius: 6px;
+    border-color: #eeff00;
+}
+
+#speed,#foh,#slider{
+    appearance: none;
+    background: rgb(41, 41, 41);
+    accent-color: blueviolet;
+    border-radius: 20px;
+}
+
+#slider{
+    width: 35px;
+}
+
+select,#time{
+    background-color: rgb(60,60,60);
+    color: white;
+    border-radius: 4px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(41, 41, 41);
+}
+
+#mover{
+    width: 310px;
+    display: inline;
+    margin-left: -120px;
+}
+
+#elipsoidal{
+    width: 310px;
+    display: inline-block;
+}
+
+a,a:visited{
+    color: blue;
+    text-decoration: none;
+}
