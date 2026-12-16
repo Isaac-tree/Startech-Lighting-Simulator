@@ -347,12 +347,6 @@ select,#time{
     border-color: rgb(41, 41, 41);
 }
 
-#mover{
-    width: 310px;
-    display: inline;
-    margin-left: -120px;
-}
-
 #elipsoidal{
     width: 310px;
     display: inline-block;
