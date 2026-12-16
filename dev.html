@@ -6,7 +6,7 @@
     <title>STLS Dev</title>
     <link rel="stylesheet" href="devstyle.css">
     <script src="script.js"></script>
-    <link rel="icon" type="image/png" href="STLS Logo.png">
+    <link rel="icon" type="image/png" href="Dev Favicon.png">
     <!--
     before release change code above to
 
@@ -72,20 +72,23 @@
     <h3>General</h3>
     <p>House Lights</p>
     <input id="foh" type="range" value="0">
-    <h3>Cues</h3>
+    <h3>Cue Settings</h3>
     <span>Loop Cues </span>
-    <input id="slider" type="range" value="0" min="0" max="1">
+    <input id="switch" type="range" value="0" min="0" max="1">
+    <br>
+    <span>Cue transition time</span>
+    <input id="slider" type="range" value="50" max="500">
+    <span>50ms</span>
 
     <h3>Developer Options</h3>
-    <br>
     <a href="index.html">Exit Developer Mode</a>
 
     <h3>Fixture Settings</h3>
     <span>Allow filament bulb blowing </span>
-    <input id="slider" type="range" value="1" min="0" max="1">
+    <input id="switch" type="range" value="1" min="0" max="1">
     <br><br>
     <span>Pre-heat filament bulbs </span>
-    <input id="slider" type="range" value="0" min="0" max="1">
+    <input id="switch" type="range" value="0" min="0" max="1">
 
     <h3>Thearte Settings</h3>
     <span>DMX Output </span>
@@ -93,6 +96,11 @@
       <option value="uni1">Universe 1</option>
       <option value="null">None</option>
     </select>
+    <br>
+    <span>Enable advanced thearte controls</span>
+    <input id="switch" type="range" value="0" min="0" max="1">
+
+    <a href="manual.html">Manual</a>
   </div>
 
   <div id="about" class="tabcontent">
@@ -161,6 +169,12 @@
 <button id="clear">Clear</button>
 <button>Record</button>
 <!--set id to fixtureSelected when selected-->
+<select id="miniMenu">
+  <option value="" disabled selected> Grp Select </option>
+  <option value="create">+ Create</option>
+  <option value="test">PARs</option>
+</select>
+
 <button id="fixture">1</button>
 <button id="fixtureSelected">2</button>
 <button id="fixture">3</button>
@@ -169,14 +183,22 @@
 <button onclick="alert('This feature is currently unavalible')">Next Cue</button>
 <button onclick="alert('This feature is currently unavalible')">Prev Cue</button>
 <br>
+<br>
+<button>Enable Presets</button>
+<!--if advanced thearte controls is enabled show content below-->
+<button>Close Curtain</button><!--toggle Close Curtain/Open Curtain-->
 
+<br>
 <!--set class to "faderButtonOn" when fader is above value of 0-->
+<input type="range" class="fader" value="0">
 <input type="range" class="fader" value="0">
 <input type="range" class="fader" value="0">
 <br>
 <button class="faderButton">Ch1</button>
 <span>⠀⠀⠀⠀</span>
 <button class="faderButton">Ch2</button>
+<span>⠀⠀⠀⠀</span>
+<button class="faderButton">Ch3</button>
 
 <br>
 

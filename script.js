@@ -142,7 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
     rainbow: p => `hsl(${p * 360}, 100%, 50%)`,
     pink: p => `hsl(${258 + wave(p) * 68}, 100%, 50%)`,
     field: p => `hsl(${65 + wave(p) * 68}, 100%, 50%)`,
-    aurora: p => `hsl(${180 + wave(p) * 100}, 100%,50%)`
+    aurora: p => `hsl(${180 + wave(p) * 100}, 100%,50%)`,
   };
 
   const intensityEffects = {

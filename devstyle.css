@@ -327,14 +327,14 @@ img{
     border-color: #eeff00;
 }
 
-#speed,#foh,#slider{
+#speed,#foh,#slider,#switch{
     appearance: none;
     background: rgb(41, 41, 41);
     accent-color: blueviolet;
     border-radius: 20px;
 }
 
-#slider{
+#switch{
     width: 35px;
 }
 
@@ -345,6 +345,12 @@ select,#time{
     border-width: 2px;
     border-style: solid;
     border-color: rgb(41, 41, 41);
+}
+
+select{
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 10px;
 }
 
 #mover{
@@ -361,4 +367,8 @@ select,#time{
 a,a:visited{
     color: blue;
     text-decoration: none;
+}
+
+#miniMenu{
+    appearance: none;
 }
