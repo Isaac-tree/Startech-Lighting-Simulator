@@ -347,11 +347,6 @@ select,#time{
     border-color: rgb(41, 41, 41);
 }
 
-#elipsoidal{
-    width: 310px;
-    display: inline-block;
-}
-
 a,a:visited{
     color: blue;
     text-decoration: none;
